@@ -1,0 +1,18 @@
+{
+  "name": "@memoria/grafo",
+  "version": "0.1.0",
+  "description": "Convierte { document, segments } en un KnowledgeGraph plano (nodos y aristas) para @memoria/indexador",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "keywords": [
+    "memoria",
+    "graph",
+    "knowledge-graph",
+    "index"
+  ],
+  "license": "UNLICENSED",
+  "devDependencies": {}
+}
